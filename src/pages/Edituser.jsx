@@ -11,7 +11,7 @@ let Edituser=()=>{
     useEffect(()=>{
         axios.get("http://localhost:5050/users/"+id)
         .then(res=>setValues(res.data));
-    },[]);
+    },[id]);
     function doEdit(e){
         e.preventDefault();
         axios.put("http://localhost:5050/users/"+id,values)
