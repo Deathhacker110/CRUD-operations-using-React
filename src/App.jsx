@@ -1,7 +1,7 @@
 import React from "react";
 import {Adduser} from "./pages/Adduser";
 import Getusers from "./pages/Getusers";
-import Removeuser from "./pages/Removeuser";
+// import Removeuser from "./pages/Removeuser";
 import Error from "./pages/Error";
 import Edituser from "./pages/Edituser";
 import { Routes,Route, BrowserRouter,Navigate } from "react-router-dom";
